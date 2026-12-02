@@ -1,5 +1,7 @@
 # ContextStellar — Claude Code Plugin
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 Real-time prompt scoring and context engineering optimization for Claude Code.
 
 Every tool use is automatically scored across 5 dimensions. **Works instantly with zero configuration** — no API key, no signup, no network required.
@@ -106,4 +108,4 @@ claude-code-plugin/
 
 ## License
 
-MIT
+This project is licensed under the [MIT License](./LICENSE).
